@@ -1,7 +1,7 @@
 # Bienvenido a la wiki MISW-DesarrolloMovil-202215
 Aquí podrá encontrar toda la información asociada con el desarrollo de la plataforma E-Porra.
 
-## Integrantes de equipo 18
+## Integrantes del equipo #18
 
 |             Nombre            |           Correo           | Rol                             |
 |:-----------------------------:|:--------------------------:|---------------------------------|
