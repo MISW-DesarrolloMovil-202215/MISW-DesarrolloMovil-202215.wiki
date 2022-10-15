@@ -3,10 +3,10 @@ Aquí podrá encontrar toda la información asociada con el desarrollo de la apl
 
 ## Integrantes del equipo #18
 
-|             Nombre            |           Correo           | Rol                             |
-|:-----------------------------:|:--------------------------:|---------------------------------|
-| Julian Acosta Jaramillo       | j.acostaj@uniandes.edu.co  | Representante del Product Owner |
-| Juan Felipe Tamayo Ospina     | j.tamayoo@uniandes.edu.co  | Miembro de equipo               |
-| Julio Cesar Pupo Vega         | jc.pupo@uniandes.edu.co    | Scrum Master                    |
-| Andres Felipe De la Hoz Gomez | a.delahozg@uniandes.edu.co | Miembro de equipo               |
+|             Nombre            |           Correo           |
+|:-----------------------------:|:--------------------------:|
+| Julian Acosta Jaramillo       | j.acostaj@uniandes.edu.co  |
+| Juan Felipe Tamayo Ospina     | j.tamayoo@uniandes.edu.co  |
+| Julio Cesar Pupo Vega         | jc.pupo@uniandes.edu.co    |
+| Andres Felipe De la Hoz Gomez | a.delahozg@uniandes.edu.co |
 
