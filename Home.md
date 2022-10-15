@@ -1,5 +1,5 @@
 # Bienvenido a la wiki MISW-DesarrolloMovil-202215
-Aquí podrá encontrar toda la información asociada con el desarrollo de la plataforma E-Porra.
+Aquí podrá encontrar toda la información asociada con el desarrollo de la aplicación móvil Vinilos.
 
 ## Integrantes del equipo #18
 
