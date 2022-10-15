@@ -10,6 +10,19 @@ Aquí podrá encontrar toda la información asociada con el desarrollo de la apl
 | Julio Cesar Pupo Vega         | jc.pupo@uniandes.edu.co    |
 | Andres Felipe De la Hoz Gomez | a.delahozg@uniandes.edu.co |
 
+## Reuniones
+
+* Frecuencia: 3 veces por semana. 
+
+* Días: lunes (reunión principal), miércoles y viernes.  
+
+* Hora: 7 PM. 
+
+* Duración estimada: 1 hora.   
+
+* Lugar: Google Meet. 
+
+
 ## Acuerdos de Equipo
 
 1. Previo a la reunión grupal de inicio de semana, cada integrante debe revisar el material teórico de la semana para que la reunión sea más productiva. 
