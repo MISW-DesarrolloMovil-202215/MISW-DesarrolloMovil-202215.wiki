@@ -33,3 +33,24 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 
 ### Retrospectiva 
 ![Retrospectiva-Inception-Equipo-18](https://user-images.githubusercontent.com/98675608/198922901-a58884d5-4aa1-4e50-9815-3d2adaa6c123.jpg)
+
+
+### Diagramas Arquitectónicos
+Diagrama de clases
+![Diagrama_Clases_Vinilos](https://user-images.githubusercontent.com/98675608/198923309-e9fbf64d-bf88-4234-a6d1-aaa89e0481b1.png)
+
+Diagrama de Componentes
+
+![Diagrama_Componentes_Vinilos](https://user-images.githubusercontent.com/98675608/198923406-b4e13ecf-225f-4976-ba34-3190e04b0332.png)
+
+Diagrama Paquetes
+
+![Diagrama_Paquetes_Vinilos](https://user-images.githubusercontent.com/98675608/198923455-ddffe6cf-fdb2-4970-943f-9fa45a923e85.png)
+
+Modelo GUI
+
+![Modelo GUI Vinilos Sprint 1](https://user-images.githubusercontent.com/98675608/198923491-289164ea-caba-4b91-baf4-d83f8761ed54.JPG)
+
+
+
+
