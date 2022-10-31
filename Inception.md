@@ -28,7 +28,8 @@ Para consultar el tablero de seguimiento del proyecto de Vinilos puedes acceder 
 ### Wireframe Navegable
 Para consultar el prototipo digital de media fidelidad (wireframe navegable) en Figma con la UI  de las ocho historias de usuario del proyecto de Vinilos puedes acceder haciendo click [aquí](https://www.figma.com/file/lYm06HacYBPck10ckTAAYq/App-UI-Builder-(Community)?node-id=0%3A1).
 
+### Estrategia de Pruebas
+Para consultar el documento de estrategias de pruebas puede acceder haciendo click [aquí](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897687/Sprint_1_Estrategia_Pruebas_Vinilos.pdf).
 
-
-
-
+### Retrospectiva 
+![Retrospectiva-Inception-Equipo-18](https://user-images.githubusercontent.com/98675608/198922901-a58884d5-4aa1-4e50-9815-3d2adaa6c123.jpg)
