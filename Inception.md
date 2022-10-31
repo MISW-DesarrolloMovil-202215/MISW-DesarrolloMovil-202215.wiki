@@ -31,6 +31,10 @@ Para consultar el prototipo digital de media fidelidad (wireframe navegable) en 
 ### Estrategia de Pruebas
 Para consultar el documento de estrategias de pruebas puede acceder haciendo click [aquí](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897687/Sprint_1_Estrategia_Pruebas_Vinilos.pdf).
 
+Inventario de Pruebas
+[Escenarios de pruebas Vinilos.xlsx](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897740/Escenarios.de.pruebas.Vinilos.1.xlsx)
+
+
 ### Retrospectiva 
 ![Retrospectiva-Inception-Equipo-18](https://user-images.githubusercontent.com/98675608/198922901-a58884d5-4aa1-4e50-9815-3d2adaa6c123.jpg)
 
