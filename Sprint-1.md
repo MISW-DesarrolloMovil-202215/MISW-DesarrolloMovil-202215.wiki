@@ -57,4 +57,4 @@ Se prueba de formma manual el aplicativo para identificar defectos que puedan es
 * Modelo GUI
 ![Modelo GUI Vinilos Sprint 1](https://user-images.githubusercontent.com/98675608/198923491-289164ea-caba-4b91-baf4-d83f8761ed54.JPG)
 
-
+https://miro.com/app/board/uXjVPGY4ITE=/
