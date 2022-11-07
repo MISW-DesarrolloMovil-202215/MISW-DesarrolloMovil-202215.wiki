@@ -34,6 +34,7 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU03 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | No se encontraron   |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ESAMNa0Lt05Lo5SjtxOazgoBREv1YY5ATkZ32my1hFphZQ?e=mgS3RU)      |
 
 **Resumen Defectos Encontrados en el Aplicativo**
+Se prueba de formma manual el aplicativo para identificar defectos que puedan estar afectando gráficamente el aplicativo, o que no correspondan con la necesidad del cliente, luego de realizar un analisis maual estricto, a cargo del equipo de pruebas sobre las funcionalidades (HU01-Consultar cátalogo de albumes, HU02-Consultar detalle de albúm) se encontraton los siguientes Issue donde se reportan de forma detallada las novedades encontradas en la ejecución del plan de pruebas manuales.
 
 | Id       | Descripción Defecto                                                | Enlace                                                                               |
 |----------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------|
