@@ -33,7 +33,7 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU02 | Consultar detalle de albúm    | Desde el detalle del album, regresar al listado de albumes y volver a acceder sobre el detalle de album 5 veces.        | No se encontraron   | [Ver vídeo]()       |
 | HU03 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | No se encontraron   |  [Ver vídeo]()      |
 
-* Resumen Defectos Encontrados en el Aplicativo
+**Resumen Defectos Encontrados en el Aplicativo**
 
 | Id       | Descripción Defecto                                                | Enlace                                                                               |
 |----------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------|
