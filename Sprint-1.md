@@ -34,6 +34,7 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU03 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | No se encontraron   |  [Ver vídeo]()      |
 
 * Resumen Defectos Encontrados en el Aplicativo
+
 | Id       | Descripción Defecto                                                | Enlace                                                                               |
 |----------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | Isuue #1 | No esta funcional el botón que redirige al Inicio de la aplicación | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/54 |
