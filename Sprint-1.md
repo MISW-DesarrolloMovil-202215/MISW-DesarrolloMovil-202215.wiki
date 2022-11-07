@@ -16,7 +16,7 @@ Inventario de Pruebas
 [Escenarios de pruebas Vinilos.xlsx](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897740/Escenarios.de.pruebas.Vinilos.1.xlsx)
 
 ### Diagramas de Arquitectura
-Diagrama de clases
+* Diagrama de clases
 ![Diagrama_Clases_Vinilos](https://user-images.githubusercontent.com/98675608/198923309-e9fbf64d-bf88-4234-a6d1-aaa89e0481b1.png)
 
 * Diagrama de Componentes
