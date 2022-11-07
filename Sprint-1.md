@@ -23,7 +23,14 @@ Inventario de Pruebas
 [Escenarios de pruebas Vinilos.xlsx](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897740/Escenarios.de.pruebas.Vinilos.1.xlsx)
 
 Resumen resultado pruebas
-
+| Id   | Historia de Usuario           | Escenario                                                                                                               | Errores encontrados |
+|------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------|
+| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes presionando el elemento de albumes desde el menú en pantalla.                              | No se encontraron   |
+| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes deslizando hacia arriba 5 veces el elemento de albumes desde el menú en pantalla.          | No se encontraron   |
+| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes, regresando a la pantalla principal y regresando a la vista de listado de albumes 5 veces. | No se encontraron   |
+| HU02 | Consultar detalle de albúm    | Consultar infromación detallada de un album, seleccionado el album desde el listado.                                    | No se encontraron   |
+| HU02 | Consultar detalle de albúm    | Desde el detalle del album, regresar al listado de albumes y volver a acceder sobre el detalle de album 5 veces.        | No se encontraron   |
+| HU02 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | No se encontraron   |
 
 
 ### Diagramas de Arquitectura
