@@ -1,5 +1,12 @@
 Esta sección está diseñada para documentar las diferentes actividades y tareas de la fase de Sprint 1 del proyecto.
 
+## Historias de Usuario Sprint 1
+
+| ID   | Nombre                        | Descripción                                                                                             | Ver detalle                                                                         |
+|------|-------------------------------|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/1 |
+| HU02 | Consultar detalle de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.          |                                                                                     https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/2|
+
 ### Product Backlog
 Para consultar el Product Backlog (PBL) de Vinilos puedes acceder haciendo click [aquí](https://github.com/orgs/MISW-DesarrolloMovil-202215/projects/3/views/4). En este enlace podrá encontrar también los relacionado con los puntos de historia de usuario, criterios de aceptación, listado de tareas y diseño de UX/UI.
 
