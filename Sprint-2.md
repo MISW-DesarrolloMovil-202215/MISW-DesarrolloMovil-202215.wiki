@@ -55,4 +55,6 @@ Se prueba de formma manual el aplicativo para identificar defectos que puedan es
 ![Diagrama_Paquetes_Vinilos](https://user-images.githubusercontent.com/98675608/198923455-ddffe6cf-fdb2-4970-943f-9fa45a923e85.png)
 
 * Modelo GUI
-![Modelo GUI Vinilos Sprint 1](https://user-images.githubusercontent.com/98675608/198923491-289164ea-caba-4b91-baf4-d83f8761ed54.JPG)
+
+![Modelo GUI Vinilos Sprint 2](https://user-images.githubusercontent.com/66291589/201484475-62d59685-e4d3-4662-9baa-e71ef3f874e6.png)
+
