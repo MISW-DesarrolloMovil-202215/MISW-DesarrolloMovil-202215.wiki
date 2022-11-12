@@ -7,6 +7,12 @@ Esta sección está diseñada para documentar las diferentes actividades y tarea
 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/1 |
 | HU02 | Consultar detalle de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.          |                                                                                     https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/2|
 
+| Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
+|------|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|
+| HU03 | Consultar listado de Artistas       | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa.                 |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/3)  |
+| HU04 | Consultar detalle de Artista        | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa.                 |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/4) |
+| HU05 | Consultar listado de Coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interesa. | [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/5) |
+
 ### Product Backlog
 Para consultar el Product Backlog (PBL) de Vinilos puedes acceder haciendo click [aquí](https://github.com/orgs/MISW-DesarrolloMovil-202215/projects/3/views/4). En este enlace podrá encontrar también los relacionado con los puntos de historia de usuario, criterios de aceptación, listado de tareas y diseño de UX/UI.
 
