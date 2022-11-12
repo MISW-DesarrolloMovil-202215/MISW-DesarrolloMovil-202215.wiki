@@ -62,6 +62,9 @@ Se prueba de formma manual el aplicativo para identificar defectos que puedan es
 
 ![Retrospectiva_Sprint_1](https://user-images.githubusercontent.com/98760318/200407217-268b6bdc-6875-479f-b173-4cefc31a5899.PNG)
 
+
+[Enlace a la retrospectiva en Miro](https://miro.com/app/board/uXjVPGY4ITE=/)
+
 #### Burn Down Chart
 * Línea azúl: Estimado
 * Línea verde: Ejecutado
@@ -71,5 +74,3 @@ Se prueba de formma manual el aplicativo para identificar defectos que puedan es
 Las tareas y actividades se realizaron bajo los tiempos estimados, teniendo en cuenta que se había planificado 2 historias de usuarios de 5 puntos cada una para desarrollar en las dos semanas de trabajo.
 
 El desarrollo de cada historia de usuario fue de aproximadamente 12 horas.
-
-[Enlace a la retrospectiva en Miro](https://miro.com/app/board/uXjVPGY4ITE=/)
