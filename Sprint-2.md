@@ -37,17 +37,6 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas deslizando hacia arriba 5 veces el elemento de Coleccionistas desde el menú en pantalla.               |                     |        |
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Coleccionistas 5 veces. |                     |        |
 
-
-* Resumen resultado de pruebas manuales
-
-Se prueba de formma manual el aplicativo para identificar defectos que puedan estar afectando gráficamente el aplicativo, o que no correspondan con la necesidad del cliente, luego de realizar un analisis maual estricto a cargo del equipo de pruebas sobre las funcionalidades (HU01-Consultar cátalogo de albumes, HU02-Consultar detalle de albúm) se encontraton los siguientes Issue donde se reportan de forma detallada las novedades encontradas en la ejecución del plan de pruebas manuales.
-
-| Id       | Descripción Defecto                                                | Enlace                                                                               |
-|----------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| Isuue #1 | No esta funcional el botón que redirige al Inicio de la aplicación | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/54 |
-| Isuee #2 | No carga una imagen al consultar y ver detalle de un album         | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/55 |
-
-
 ### Diagramas de Arquitectura
 * Diagrama de clases
 ![Diagrama_Clases_Vinilos](https://user-images.githubusercontent.com/98675608/198923309-e9fbf64d-bf88-4234-a6d1-aaa89e0481b1.png)
