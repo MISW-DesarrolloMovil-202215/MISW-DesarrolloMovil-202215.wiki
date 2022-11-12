@@ -20,7 +20,8 @@ Para consultar el prototipo digital de media fidelidad (wireframe navegable) en 
 Para consultar el documento de estrategias de pruebas puede acceder haciendo click [aquí](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897687/Sprint_1_Estrategia_Pruebas_Vinilos.pdf).
 
 * Inventario de Pruebas
-[Escenarios de pruebas Vinilos.xlsx](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9897740/Escenarios.de.pruebas.Vinilos.1.xlsx)
+[Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/ES6cG2ZJ0cBAqKNx6U2HcrYBrs7zLp-CSSBjGjOPgdULcQ?e=ZGR2aF)
+
 
 * Resumen resultado pruebas
 
