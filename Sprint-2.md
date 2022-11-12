@@ -25,14 +25,18 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 
 * Resumen resultado pruebas
 
-| Id   | Historia de Usuario           | Escenario                                                                                                               | Errores encontrados | Enlace |
-|------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------|--------|
-| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes presionando el elemento de albumes desde el menú en pantalla.                              | No se encontraron   |   [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EZ-E_UaA1CNCily_0uJjI5wBd0Wg0at08huF-UCENRQ9oA?e=YK2w2J)     |
-| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes deslizando hacia arriba 5 veces el elemento de albumes desde el menú en pantalla.          | No se encontraron   |   [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EQI3Aa3LiTRKuNFw2Krix3EBqG5i6Hu4a0pMt9cZaJ68Qw?e=klNb5q)     |
-| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes, regresando a la pantalla principal y regresando a la vista de listado de albumes 5 veces. | No se encontraron   |   [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EfDtwJNH4HlDj9-jHZ-KD0UBOZuhsiHZBvn2OyVRCkadjA?e=PZDaFY)     |
-| HU02 | Consultar detalle de albúm    | Consultar infromación detallada de un album, seleccionado el album desde el listado.                                    | Ver Issue #2   |   [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/Ef7ACg-FfPJCm7peaLHfNoYBMTAzAbWf-KUsPTPOPCE5pw?e=Sdo3vv)     |
-| HU02 | Consultar detalle de albúm    | Desde el detalle del album, regresar al listado de albumes y volver a acceder sobre el detalle de album 5 veces.        | No se encontraron   | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ESLp4ILNtwVOln_NGTuOBnMBYuBCGO_XCSz2Tbh7y37U3A?e=A6hoET)       |
-| HU02 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | No se encontraron   |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ESAMNa0Lt05Lo5SjtxOazgoBREv1YY5ATkZ32my1hFphZQ?e=mgS3RU)      |
+| Id   | Historia de Usuario                 | Escenario                                                                                                                                  | Errores encontrados | Enlace |
+|------|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------------------|--------|
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas seleccionando y presionando el  elemento de Artistas desde el menú en pantalla.                              |                     |        |
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas deslizando hacia arriba 5 veces el elemento de Artistas desde el menú en pantalla.                           |                     |        |
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Artistas 5 veces.             |                     |        |
+| HU04 | Consultar detalle de artista        | Consultar detalle de un Artista, seleccionado el album desde el listado de Artistas del menú principal.                                    |                     |        |
+| HU04 | Consultar detalle de artista        | Desde el detalle del Artista, regresar al listado de Artistas y volver a acceder al detalle de albúm, repitiendo esto unas 5 veces.        |                     |        |
+| HU04 | Consultar detalle de artista        | Seleccionar varios de los elementos visibles del detalle de un Artista durante 5 veces.                                                    |                     |        |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas seleccionando y presionando el  elemento de Artistas desde el menú en pantalla.                        |                     |        |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas deslizando hacia arriba 5 veces el elemento de Coleccionistas desde el menú en pantalla.               |                     |        |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Coleccionistas 5 veces. |                     |        |
+
 
 * Resumen resultado de pruebas manuales
 
