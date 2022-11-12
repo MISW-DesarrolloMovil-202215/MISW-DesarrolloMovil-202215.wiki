@@ -63,6 +63,8 @@ Se prueba de formma manual el aplicativo para identificar defectos que puedan es
 ![Retrospectiva_Sprint_1](https://user-images.githubusercontent.com/98760318/200407217-268b6bdc-6875-479f-b173-4cefc31a5899.PNG)
 
 #### Burn Down Chart
+* Línea azúl: Estimado
+* Línea verde: Ejecutado
 ![image](https://user-images.githubusercontent.com/66291589/201482624-8accc3d8-ea39-4bf6-af6e-b25449d2d7a6.png)
 
 
