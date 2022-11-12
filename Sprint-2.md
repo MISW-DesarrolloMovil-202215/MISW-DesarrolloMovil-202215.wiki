@@ -2,10 +2,6 @@ Esta sección está diseñada para documentar las diferentes actividades y tarea
 
 ## Historias de Usuario Sprint 2
 
-| Id   | Nombre                        | Descripción                                                                                             | Ver detalle                                                                         |
-|------|-------------------------------|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/1 |
-| HU02 | Consultar detalle de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.          |                                                                                     https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/2|
 
 | Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
 |------|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|
