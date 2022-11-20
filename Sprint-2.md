@@ -40,7 +40,20 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Coleccionistas 5 veces. |                     |        |
 
 * Resumen resultado de Micro-optimizaciones 
+
 Se realizan pruebas con análisis estático del código con la herramienta Lint, con el fin de supervisar y realizar mejoras sobre el código que influyan en un mejor rendimiento de la aplicación en términos de memoria, tiempo de ejecución, y consumo general de recursos. A continuación, se presenta un listado de las micro-optimizaciones generadas.
+
+| Id | Nombre                                                                                     | Descripción                                                                                                                                          | Ver detalle                                                                          |
+|----|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| 01 | Invalidación de datos de AllRecycler View                                                  | Se corrige ineficiencia de código al implementar método notifyDataSetChanged.                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/59 |
+| 02 | Obsolete layout params                                                                     | Se corrige obsolencia en código de parametros en layout. .                                                                                           | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/60 |
+| 03 | Unused resources                                                                           | Se corrige el no uso de llave/valor en los recursos.                                                                                                 | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/61 |
+| 04 | Useless parent layout                                                                      | Se reporta un falso positivo.                                                                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/62 |
+| 05 | Overdraw painting regions more than once                                                   | Se reporta un falso positivo.                                                                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/63 |
+| 06 | Limpieza de referencias huerfanas y optimización de memoria en los ciclos de procesamiento | Se retiran en las clases y código aquellas referencias (imports) que no se usan, así como la optimización de memoria en los ciclos de procezamiento. | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/64 |
+| 07 | Implementación de Corrutinas                                                               | Se realiza refactorización de código implemetnando corrutinas.                                                                                       | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/65 |
+| 08 | Implementación de Caching                                                                  | Se implementa caching para el almacenamiento de imágenes.                                                                                            | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/66 |
+
 
 ### Diagramas de Arquitectura
 * Diagrama de clases
