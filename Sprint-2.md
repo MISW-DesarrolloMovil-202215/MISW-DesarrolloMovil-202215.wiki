@@ -21,11 +21,11 @@ Para consultar el prototipo digital de media fidelidad (wireframe navegable) en 
 ### Estrategia de Pruebas
 Para consultar el documento de estrategias de pruebas puede acceder haciendo click aquí [Sprint_2_Estrategia_Pruebas_Vinilos.pdf](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9995576/Sprint_2_Estrategia_Pruebas_Vinilos.pdf).
 
-* Inventario de Pruebas
+* Inventario de Pruebas:
 [Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/ES6cG2ZJ0cBAqKNx6U2HcrYBrs7zLp-CSSBjGjOPgdULcQ?e=ZGR2aF)
 
 
-* Resumen resultado pruebas
+* Resumen resultado pruebas:
 
 | Id   | Historia de Usuario                 | Escenario                                                                                                                                  | Errores encontrados | Enlace |
 |------|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------------------|--------|
@@ -38,6 +38,9 @@ Para consultar el documento de estrategias de pruebas puede acceder haciendo cli
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas seleccionando y presionando el  elemento de Artistas desde el menú en pantalla.                        |                     |        |
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas deslizando hacia arriba 5 veces el elemento de Coleccionistas desde el menú en pantalla.               |                     |        |
 | HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Coleccionistas 5 veces. |                     |        |
+
+* Resumen resultado de Micro-optimizaciones 
+Se realizan pruebas con análisis estático del código con la herramienta Lint, con el fin de supervisar y realizar mejoras sobre el código que influyan en un mejor rendimiento de la aplicación en términos de memoria, tiempo de ejecución, y consumo general de recursos. A continuación, se presenta un listado de las micro-optimizaciones generadas.
 
 ### Diagramas de Arquitectura
 * Diagrama de clases
