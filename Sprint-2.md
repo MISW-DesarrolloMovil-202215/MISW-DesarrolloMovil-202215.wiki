@@ -21,7 +21,7 @@ Para consultar el tablero de seguimiento del proyecto de Vinilos puedes acceder 
 Para consultar el prototipo digital de media fidelidad (wireframe navegable) en Figma con la UI  de las ocho historias de usuario del proyecto de Vinilos puedes acceder haciendo click [aquí](https://www.figma.com/file/lYm06HacYBPck10ckTAAYq/App-UI-Builder-(Community)?node-id=0%3A1).
 
 ### Estrategia de Pruebas
-Para consultar el documento de estrategias de pruebas puede acceder haciendo click aquí [Sprint_2_Estrategia_Pruebas_Vinilos.pdf](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/9995576/Sprint_2_Estrategia_Pruebas_Vinilos.pdf).
+Para consultar el documento de estrategias de pruebas puede acceder haciendo click aquí: [Sprint_2_Estrategia_Pruebas_Vinilos.pdf](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/files/10053263/Sprint_2_Estrategia_Pruebas_Vinilos.pdf)
 
 * Inventario de Pruebas:
 [Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/ES6cG2ZJ0cBAqKNx6U2HcrYBrs7zLp-CSSBjGjOPgdULcQ?e=ZGR2aF)
