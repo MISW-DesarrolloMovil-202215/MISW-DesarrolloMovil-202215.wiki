@@ -70,6 +70,8 @@ A continuaci√≥n, se presenta un resumen de los resultados obtenidos, para ver m√
 ![image](https://user-images.githubusercontent.com/66291589/202953819-e183b20f-ce44-400c-b1d1-8aa018b321e0.png)
 
 
+***
+
 > #### Resultados dispositivo 2 (Pixel 3a): 
 
 * √Ånalisis de CPU: Se logra reducir el uso de la CPU en un promedio de 5% en las 5 historias de usuario desarrolladas.
@@ -80,7 +82,7 @@ A continuaci√≥n, se presenta un resumen de los resultados obtenidos, para ver m√
 ![image](https://user-images.githubusercontent.com/66291589/202953866-60cfd637-c344-4155-85ff-cda207f8d19d.png)
 
 
-
+***
 
 > #### Resultados dispositivo 3 (Samsung A50): 
 
@@ -91,6 +93,8 @@ A continuaci√≥n, se presenta un resumen de los resultados obtenidos, para ver m√
 * √Ånalisis de Memoria: Se encuentran mejoras en el porcentaje de uso de la memoria RAM. En el conjunto de las historias de usuario se logra optimizar su %uso en un  promedio de 42% aproximadamente.
 ![image](https://user-images.githubusercontent.com/66291589/202953899-4a2de3db-7ef0-4d2c-ac89-b57413b3103f.png)
 
+
+***
 
 
 ### Diagramas de Arquitectura
