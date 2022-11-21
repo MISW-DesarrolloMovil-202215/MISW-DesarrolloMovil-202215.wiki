@@ -65,7 +65,7 @@ Se realizan pruebas con análisis estático del código con la herramienta Lint,
 
 ### Reporte perfilamiento
 
-Se realizaron analisis de perfilamiento sobre la aplicación antes de realizar las micro-optimizaciones y luego de implementar estas, junto con la Correlación y la implementación de Caching. 
+Se realizaron analisis de perfilamiento sobre la aplicación antes de realizar las micro-optimizaciones y luego de implementar estas, junto con las Corrutinas y la implementación de Caching. 
 A continuación, se presenta un resumen de los resultados obtenidos, para ver más detalle acceda al siguiente reporte: [Perfilamiento_App_Vinilos](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/ETbmOa1yaBdJhalBbVdZAO8BkhLkZ2l1Qyex0_9_vNJZ2Q?e=5eDFjx)
 
 > #### Resultados dispositivo 1 (Nexus 6): 
