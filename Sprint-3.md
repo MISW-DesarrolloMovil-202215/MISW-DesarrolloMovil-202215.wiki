@@ -1,4 +1,6 @@
-Sprint 3
+### Retrospectiva Sprint 2
+
+Para ver el detalle de la retrospectiva del Sprint anterior, entrar [aquí](https://miro.com/app/board/uXjVP_js1cU=/?share_link_id=142861145536)
 
 
 ## Historias de Usuario Sprint 3
