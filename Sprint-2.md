@@ -1,6 +1,6 @@
 Esta sección está diseñada para documentar las diferentes actividades y tareas de la fase de Sprint 2 del proyecto.
 
-## Sprint retrospectiva 1
+### Sprint retrospectiva 1
 Para ver la retrospectiva y gráfica de velocidad de la iteración 1, [click aquí](https://miro.com/app/board/uXjVPGY4ITE=/)
 
 ### Sprint retrospectiva 2
