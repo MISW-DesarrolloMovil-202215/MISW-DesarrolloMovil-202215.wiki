@@ -69,7 +69,7 @@ A continuación, se presenta un resumen de los resultados obtenidos, para ver m�
 > #### Resultados dispositivo 1 (Nexus 6): 
 
 * Ánalisis de CPU: A partir de la implementación de las corrutinas y las microoptimizaciones, se logra alcanzar mejoras en la reducción del porcentaje de uso de CPU en apróximadamente 5% para las 5 historias de usuario desarrolladas en éste 2do Sprint.
-![image](https://user-images.githubusercontent.com/66291589/202953793-eecf6246-a699-4735-8365-169500a469dd.png)
+
 
 
 * Ánalisis de Memoria: La reducción de la memoria en el código es cerca de 10 MB por historia, lo que representa una reducción de apróximadamente del 21% de memoria para las 5 historias deusuario implementadas. Se hace evidente que la implementación de Caching y las microoptimizaciones al deshacerse de recursos no utilizados mejoran el rendimiento de la aplicación.
@@ -115,4 +115,4 @@ A continuación, se presenta un resumen de los resultados obtenidos, para ver m�
 
 * Modelo GUI
 
-![Modelo GUI Vinilos Sprint 2](https://user-images.githubusercontent.com/66291589/201484475-62d59685-e4d3-4662-9baa-e71ef3f874e6.png)
+![Modelo GUI Vinilos Sprint 3]()
