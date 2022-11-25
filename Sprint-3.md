@@ -1,1 +1,118 @@
 Sprint 3
+
+
+## Historias de Usuario Sprint 3
+
+
+| Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
+|------|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|
+| HU03 | Consultar listado de Artistas       | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa.                 |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/3)  |
+
+
+### Product Backlog
+Para consultar el Product Backlog (PBL) de Vinilos puedes acceder haciendo click [aquí](https://github.com/orgs/MISW-DesarrolloMovil-202215/projects/3/views/4). En este enlace podrá encontrar también los relacionado con los puntos de historia de usuario, criterios de aceptación, listado de tareas y diseño de UX/UI.
+
+### Tablero de Seguimiento
+Para consultar el tablero de seguimiento del proyecto de Vinilos puedes acceder haciendo click [aquí](https://github.com/orgs/MISW-DesarrolloMovil-202215/projects/3/views/1).
+
+### Wireframe Navegable
+Para consultar el prototipo digital de media fidelidad (wireframe navegable) en Figma con la UI  de las ocho historias de usuario del proyecto de Vinilos puedes acceder haciendo click [aquí](https://www.figma.com/file/lYm06HacYBPck10ckTAAYq/App-UI-Builder-(Community)?node-id=0%3A1).
+
+### Estrategia de Pruebas
+Para consultar el documento de estrategias de pruebas puede acceder haciendo click aquí: 
+
+* Inventario de Pruebas:
+[Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/ES6cG2ZJ0cBAqKNx6U2HcrYBrs7zLp-CSSBjGjOPgdULcQ?e=ZGR2aF)
+
+
+*  Resumen resultado pruebas:
+
+|  Id  |         Historia de Usuario         |                                                                  Escenario                                                                 | Enlace |
+|:----:|:-----------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------:|:------:|
+| HU01 | Consultar cátalogo de albumes |                Consultar listado de albumes presionando el elemento de albumes desde el menú en pantalla.               | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EZ-E_UaA1CNCily_0uJjI5wBd0Wg0at08huF-UCENRQ9oA?e=YK2w2J) |
+| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes deslizando hacia arriba 5 veces el elemento de albumes desde el menú en pantalla.          | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EQI3Aa3LiTRKuNFw2Krix3EBqG5i6Hu4a0pMt9cZaJ68Qw?e=klNb5q) |
+| HU01 | Consultar cátalogo de albumes | Consultar listado de albumes, regresando a la pantalla principal y regresando a la vista de listado de albumes 5 veces. | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EfDtwJNH4HlDj9-jHZ-KD0UBOZuhsiHZBvn2OyVRCkadjA?e=PZDaFY) |
+| HU02 | Consultar detalle de albúm    | Consultar infromación detallada de un album, seleccionado el album desde el listado.                                    | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/Ef7ACg-FfPJCm7peaLHfNoYBMTAzAbWf-KUsPTPOPCE5pw?e=Sdo3vv) |
+| HU02 | Consultar detalle de albúm    | Desde el detalle del album, regresar al listado de albumes y volver a acceder sobre el detalle de album 5 veces.        | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ESLp4ILNtwVOln_NGTuOBnMBYuBCGO_XCSz2Tbh7y37U3A?e=A6hoET) |
+| HU02 | Consultar detalle de albúm    | Seleccionar varios clics sobre el detalle de un album durante 5 veces.                                                  | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ESAMNa0Lt05Lo5SjtxOazgoBREv1YY5ATkZ32my1hFphZQ?e=mgS3RU) |
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas seleccionando y presionando el elemento de Artistas desde el menú en pantalla.                               | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ETGzFl_3y3FJuabAkoHndq0BZKHumb_IpZPofZdIufVmiA?e=BYTRB5)       |
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas deslizando hacia arriba 5 veces el elemento de Artistas desde el menú en pantalla.                           |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EQRfcz1zhhhBn9HhzdxE82MB33mtSanC-33Sjc1Gn2-gPw?e=sSEtG3)      |
+| HU03 | Consultar listado de artistas       | Consultar listado de Artistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Artistas 5 veces.             |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EY4eCnEG1apDjLyZEIrZgSMBLaOZT1WqR1K_9Nd_7LN98w?e=ftdzVb)      |
+| HU04 | Consultar detalle de artista        | Consultar detalle de un Artista, seleccionado el album desde el listado de Artistas del menú principal.                                    | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EWGSGfvtc-lAnLI1xglHJ98BylGK5n38KyZ903G3IELW8Q?e=6EaNIC)       |
+| HU04 | Consultar detalle de artista        | Desde el detalle del Artista, regresar al listado de Artistas y volver a acceder al detalle de albúm, repitiendo esto unas 5 veces.        |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EZU2c6D-X6RLutjlSilK2rcBgGXSeRCydYrGT0NPlODUMg?e=fKgPNJ)      |
+| HU04 | Consultar detalle de artista        | Seleccionar varios de los elementos visibles del detalle de un Artista durante 5 veces.                                                    |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EYz0yXaxv1hLvSLP7R032kgBRBDwqd0V6zmCOyRuFiZqtQ?e=IbJC9a)      |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas seleccionando y presionando el elemento de Artistas desde el menú en pantalla.                         |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ERrOZQWpsQpHiXmyCCGvxLYB4oZF3ay3RU8WyY7X-Moixw?e=llowFp)      |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas deslizando hacia arriba 5 veces el elemento de Coleccionistas desde el menú en pantalla.               | [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EfA36aeVcuhMs_nkX1xJ9EcB-g4UF2-SQNHxi1xth4odEg?e=LLtwfF)       |
+| HU05 | Consultar listado de coleccionistas | Consultar listado de Coleccionistas, regresar a la pantalla principal y volver a ingresar a la vista de listado de Coleccionistas 5 veces. |  [Ver vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EZKuLCqRPCJMlDtKGxtiUxcBNISF3CFJsDANzOaGBj5vzw?e=hOvYlM)      |
+
+
+* Resumen resultado de Micro-optimizaciones 
+
+Se realizan pruebas con análisis estático del código con la herramienta Lint, con el fin de supervisar y realizar mejoras sobre el código que influyan en un mejor rendimiento de la aplicación en términos de memoria, tiempo de ejecución, y consumo general de recursos. A continuación, se presenta un listado de las micro-optimizaciones generadas.
+
+| Id | Nombre                                                                                     | Descripción                                                                                                                                          | Ver detalle                                                                          |
+|----|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| 01 | Invalidación de datos de AllRecycler View                                                  | Se corrige ineficiencia de código al implementar método notifyDataSetChanged.                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/59 |
+| 02 | Obsolete layout params                                                                     | Se corrige obsolencia en código de parametros en layout. .                                                                                           | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/60 |
+| 03 | Unused resources                                                                           | Se corrige el no uso de llave/valor en los recursos.                                                                                                 | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/61 |
+| 04 | Useless parent layout                                                                      | Se reporta un falso positivo.                                                                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/62 |
+| 05 | Overdraw painting regions more than once                                                   | Se reporta un falso positivo.                                                                                                                        | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/63 |
+| 06 | Limpieza de referencias huerfanas y optimización de memoria en los ciclos de procesamiento | Se retiran en las clases y código aquellas referencias (imports) que no se usan, así como la optimización de memoria en los ciclos de procezamiento. | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/64 |
+| 07 | Implementación de Corrutinas                                                               | Se realiza refactorización de código implementando corrutinas.                                                                                       | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/65 |
+| 08 | Implementación de Caching                                                                  | Se implementa caching para el almacenamiento de imágenes.                                                                                            | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/66 |
+
+### Reporte perfilamiento
+
+Se realizaron analisis de perfilamiento sobre la aplicación antes de realizar las micro-optimizaciones y luego de implementar estas, junto con las Corrutinas y la implementación de Caching. 
+A continuación, se presenta un resumen de los resultados obtenidos, para ver más detalle acceda al siguiente reporte: [Perfilamiento_App_Vinilos](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/ETbmOa1yaBdJhalBbVdZAO8BkhLkZ2l1Qyex0_9_vNJZ2Q?e=5eDFjx)
+
+> #### Resultados dispositivo 1 (Nexus 6): 
+
+* Ánalisis de CPU: A partir de la implementación de las corrutinas y las microoptimizaciones, se logra alcanzar mejoras en la reducción del porcentaje de uso de CPU en apróximadamente 5% para las 5 historias de usuario desarrolladas en éste 2do Sprint.
+![image](https://user-images.githubusercontent.com/66291589/202953793-eecf6246-a699-4735-8365-169500a469dd.png)
+
+
+* Ánalisis de Memoria: La reducción de la memoria en el código es cerca de 10 MB por historia, lo que representa una reducción de apróximadamente del 21% de memoria para las 5 historias deusuario implementadas. Se hace evidente que la implementación de Caching y las microoptimizaciones al deshacerse de recursos no utilizados mejoran el rendimiento de la aplicación.
+
+
+***
+
+> #### Resultados dispositivo 2 (Pixel 3a): 
+
+* Ánalisis de CPU: Se logra reducir el uso de la CPU en un promedio de 5% en las 5 historias de usuario desarrolladas.
+
+
+
+* Ánalisis de Memoria: El uso de memoria RAM se reduce en un promedio de 18 MB por historia de usuario implementada. Esto representa una reducción de un 66% en el uso de memoria RAM para las 5 historias de usuario.
+
+
+
+***
+
+> #### Resultados dispositivo 3 (Samsung A50): 
+
+* Ánalisis de CPU: Se encuentran mejoras en el porcentaje de uso de CPU. En el conjunto de las historias de usuario se logra disminuir el %uso de CPU en un promedio de 16% aproximadamente.
+
+
+
+* Ánalisis de Memoria: Se encuentran mejoras en el porcentaje de uso de la memoria RAM. En el conjunto de las historias de usuario se logra optimizar su %uso en un  promedio de 42% aproximadamente.
+
+
+
+***
+
+
+### Diagramas de Arquitectura
+* Diagrama de clases
+![Diagrama_Clases_Vinilos](https://user-images.githubusercontent.com/98675608/198923309-e9fbf64d-bf88-4234-a6d1-aaa89e0481b1.png)
+
+* Diagrama de Componentes
+![image](https://user-images.githubusercontent.com/66291589/200224674-8c8f7f99-a562-4136-a340-af903d696b2b.png)
+
+
+* Diagrama Paquetes
+![Diagrama_Paquetes_Vinilos](https://user-images.githubusercontent.com/98675608/198923455-ddffe6cf-fdb2-4970-943f-9fa45a923e85.png)
+
+* Modelo GUI
+
+![Modelo GUI Vinilos Sprint 2](https://user-images.githubusercontent.com/66291589/201484475-62d59685-e4d3-4662-9baa-e71ef3f874e6.png)
