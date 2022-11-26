@@ -12,7 +12,7 @@ Las tareas y actividades se realizaron bajo los tiempos estimados, teniendo en c
 
 El desarrollo de cada historia de usuario para este Sprint 2 fue de aproximadamente 5 horas.
 
-
+## Historias de Usuario Sprint 3
 
 | Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
 |------|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|
