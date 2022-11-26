@@ -14,10 +14,11 @@ El desarrollo de cada historia de usuario para este Sprint 2 fue de aproximadame
 
 ## Historias de Usuario Sprint 3
 
-| Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
-|------|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|
-| HU03 | Consultar listado de Artistas       | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa.                 |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/3)  |
-
+| Id   | Nombre                                                 | Descripción                                                                                         | Ver detalle |
+|------|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-------------|
+| HU06 | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/6)    |
+| HU07 | Crear álbum                                            | Como coleccionista quiero agregar un álbum al listado.                                              |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/7)   |
+| HU08 | Asociar tracks a un álbum                              | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo.                    |  [Ver](https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/8)   |
 
 ### Product Backlog
 Para consultar el Product Backlog (PBL) de Vinilos puedes acceder haciendo click [aquí](https://github.com/orgs/MISW-DesarrolloMovil-202215/projects/3/views/4). En este enlace podrá encontrar también los relacionado con los puntos de historia de usuario, criterios de aceptación, listado de tareas y diseño de UX/UI.
