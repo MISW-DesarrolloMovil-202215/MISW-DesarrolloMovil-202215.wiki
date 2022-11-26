@@ -2,8 +2,12 @@
 
 Para ver el detalle de la retrospectiva del Sprint anterior, entrar [aquí](https://miro.com/app/board/uXjVP_js1cU=/?share_link_id=142861145536)
 
+![image](https://user-images.githubusercontent.com/66291589/204097232-56309dfd-49d9-48a9-94c3-5e52f24abc89.png)
 
-## Historias de Usuario Sprint 3
+![image](https://user-images.githubusercontent.com/66291589/204097264-4e507a4d-4285-4e85-b37f-eb8bda211faf.png)
+
+![image](https://user-images.githubusercontent.com/66291589/204097286-02d63e6d-a205-433f-b837-783ff6295bf5.png)
+
 
 
 | Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
