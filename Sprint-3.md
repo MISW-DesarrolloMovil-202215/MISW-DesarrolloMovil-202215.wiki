@@ -8,6 +8,10 @@ Para ver el detalle de la retrospectiva del Sprint anterior, entrar [aquí](http
 
 ![image](https://user-images.githubusercontent.com/66291589/204097286-02d63e6d-a205-433f-b837-783ff6295bf5.png)
 
+Las tareas y actividades se realizaron bajo los tiempos estimados, teniendo en cuenta que se habían planificado 3 historias de usuarios con 3 puntos cada una para desarrollar en las dos semanas de trabajo.
+
+El desarrollo de cada historia de usuario para este Sprint 2 fue de aproximadamente 5 horas.
+
 
 
 | Id   | Nombre                              | Descripción                                                                                                   | Ver detalle |
