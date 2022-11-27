@@ -126,4 +126,7 @@ A continuaci√≥n, se presenta un resumen de los resultados obtenidos, para ver m√
 
 * Modelo GUI
 
-![Modelo GUI Vinilos Sprint 3]()
+![image](https://user-images.githubusercontent.com/66291589/204118274-dfd3c547-b8f7-4b62-8c17-b9ccdb11b913.png)
+
+![image](https://user-images.githubusercontent.com/66291589/204118307-63c8f987-2d3c-40cf-89ac-f40785b7908b.png)
+
