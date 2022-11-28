@@ -30,10 +30,10 @@ Para consultar el tablero de seguimiento del proyecto de Vinilos puedes acceder 
 Para consultar el prototipo digital de media fidelidad (wireframe navegable) en Figma con la UI  de las ocho historias de usuario del proyecto de Vinilos puedes acceder haciendo click [aquí](https://www.figma.com/file/lYm06HacYBPck10ckTAAYq/App-UI-Builder-(Community)?node-id=0%3A1).
 
 ### Estrategia de Pruebas
-Para consultar el documento de estrategias de pruebas puede acceder haciendo click aquí: 
+Para consultar el documento de estrategias de pruebas puede acceder haciendo [click aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/EfQiFES_1LxGokE2uPYQb3kBffiiBUSr-clN5-7EgyciAA?e=DPOh0r): 
 
 * Inventario de Pruebas:
-[Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/ES6cG2ZJ0cBAqKNx6U2HcrYBrs7zLp-CSSBjGjOPgdULcQ?e=ZGR2aF)
+[Escenarios de pruebas Vinilos.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_tamayoo_uniandes_edu_co/EUB0i92nG-JOowz8hHwXCZoBr5-JO9OG2MGwEvJlAKsKJg?e=jMJ1ca)
 
 
 *  Resumen resultado pruebas:
