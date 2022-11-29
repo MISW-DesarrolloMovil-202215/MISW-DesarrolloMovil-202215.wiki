@@ -5,3 +5,4 @@
 * [Reunión de equipo W5](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EbOa3vKcRRtMqj6_MmA_oPcBOqVoscCx4QQiPA-z6DNyVw?e=CzDQjs)
 * [Reunión de equipo W6](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EcoZ1lI156lNjjxlbm6j2oQBEnnAHQ2O7O9aEQHiFSrz5Q?e=PUdh0e)
 * [Reunión de equipo W7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EUEtcqgOGY1KsLMgXPKZbwYBZKj1Ul-TWwzmmX6mz3yjgw?e=ouBs4Q)
+* [Reunión de equipo W8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/EQf7Y6YfXBBFjjpdcl5UhzMB7NhTCUxClFozFh868hjzfA?e=SxZ7XV)
