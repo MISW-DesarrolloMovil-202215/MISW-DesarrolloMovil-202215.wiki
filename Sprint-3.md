@@ -82,7 +82,7 @@ Se realizan pruebas con análisis estático del código con la herramienta Lint,
 | 07 | Implementación de Corrutinas                                                               | Se realiza refactorización de código implementando corrutinas.                                                                                       | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/65 |
 | 08 | Implementación de Caching                                                                  | Se implementa caching para el almacenamiento de imágenes.                                                                                            | https://github.com/MISW-DesarrolloMovil-202215/MISW-DesarrolloMovil-202215/issues/66 |
 
-* Resumen pruebas accesibilidad
+* Reporte de análisis de pruebas de accesibilidad
 
 | Id       | Nombre                                     | Descripción                                                                                                                                                                                                                                                                   | Enlace  |
 |----------|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
