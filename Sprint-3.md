@@ -106,7 +106,7 @@ A continuación, se comparte el mapa de rastreo ejecutado durante las pruebas en
 ### Reporte perfilamiento
 
 Se realizaron analisis de perfilamiento sobre la aplicación antes de realizar las micro-optimizaciones y luego de implementar estas, junto con las Corrutinas y la implementación de Caching. 
-A continuación, se presenta un resumen de los resultados obtenidos, para ver más detalle acceda al siguiente reporte: [Perfilamiento_App_Vinilos](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/EZxgd78MK6JOr5mOj3P_EqcBtMV4tJutizMVk0Ex6fU7rQ?e=JaKHKe)
+A continuación, se presenta un resumen de los resultados obtenidos, para ver más detalle acceda al siguiente reporte: [Reporte_Detallado_Perfilamiento_App_Vinilos](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/EZxgd78MK6JOr5mOj3P_EqcBtMV4tJutizMVk0Ex6fU7rQ?e=JaKHKe)
 
 > #### Resultados dispositivo 1 (Nexus 6): 
 
