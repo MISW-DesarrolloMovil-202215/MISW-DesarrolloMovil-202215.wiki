@@ -110,34 +110,31 @@ A continuación, se presenta un resumen de los resultados obtenidos, para ver m�
 
 > #### Resultados dispositivo 1 (Nexus 6): 
 
-* Ánalisis de CPU: A partir de la implementación de las corrutinas y las microoptimizaciones, se logra alcanzar mejoras en la reducción del porcentaje de uso de CPU en apróximadamente 5% para las 5 historias de usuario desarrolladas en éste 2do Sprint.
+* Ánalisis de CPU: A partir de la implementación de las corrutinas y las microoptimizaciones, se logra alcanzar mejoras en la reducción del porcentaje de uso de CPU en apróximadamente 5% para las 5 historias de usuario desarrolladas en el Sprint 2 y una reducción del 6% para las HUs del Sprint 3 .
 
 
 
-* Ánalisis de Memoria: La reducción de la memoria en el código es cerca de 10 MB por historia, lo que representa una reducción de apróximadamente del 21% de memoria para las 5 historias deusuario implementadas. Se hace evidente que la implementación de Caching y las microoptimizaciones al deshacerse de recursos no utilizados mejoran el rendimiento de la aplicación.
+* Ánalisis de Memoria: La reducción de la memoria en el código en las 5 historias de usuario del Sprint 2 es cerca de 10 MB por historia, lo que representa una reducción de apróximadamente del 21% de memoria. En cuanto a las 3 HUs del Sprint 3, se logra una reducción de RAM de 2 MB, equivalente a un 5%. A partir de estos resultados, se hace evidente que la implementación de Caching y las microoptimizaciones al deshacerse de recursos no utilizados mejoran el rendimiento de la aplicación.
 
 
 ***
 
 > #### Resultados dispositivo 2 (Pixel 3a): 
 
-* Ánalisis de CPU: Se logra reducir el uso de la CPU en un promedio de 5% en las 5 historias de usuario desarrolladas.
+* Ánalisis de CPU: Se logra reducir el uso de la CPU en un promedio de 5% en las 5 historias de usuario desarrolladas en el Sprint 2 y de igual manera se logra una reducción de 5% para las 3 historias de usuario implementadas en el Sprint 3.
 
 
-
-* Ánalisis de Memoria: El uso de memoria RAM se reduce en un promedio de 18 MB por historia de usuario implementada. Esto representa una reducción de un 66% en el uso de memoria RAM para las 5 historias de usuario.
-
+* Ánalisis de Memoria: El uso de memoria RAM se reduce en un promedio de 18 MB por historia de usuario implementada, lo que representa una reducción de un 66% en el uso de memoria RAM para las 5 historias de usuario del Sprint 2. En cuanto al Sprint 3, se logra reducir un promedio de 6.6 MB por historia de usuario, lo equivalente a un 21% de reducción en consumo de memoria RAM.
 
 
 ***
 
 > #### Resultados dispositivo 3 (Samsung A50): 
 
-* Ánalisis de CPU: Se encuentran mejoras en el porcentaje de uso de CPU. En el conjunto de las historias de usuario se logra disminuir el %uso de CPU en un promedio de 16% aproximadamente.
+* Ánalisis de CPU: Se encuentran mejoras en el porcentaje de uso de CPU. En el conjunto de las historias de usuario se logra disminuir el %uso de CPU en un promedio de 16% aproximadamente para el Sprint 2 y una reducción del 6% para el Sprint 3.
 
 
-
-* Ánalisis de Memoria: Se encuentran mejoras en el porcentaje de uso de la memoria RAM. En el conjunto de las historias de usuario se logra optimizar su %uso en un  promedio de 42% aproximadamente.
+* Ánalisis de Memoria: Se encuentran mejoras en el porcentaje de uso de la memoria RAM. En el conjunto de las historias de usuario se logra optimizar su %uso en un  promedio de 42% aproximadamente durante el Sprint 2 y un 37% de reducción en consumo de memoria RAM para el Sprint 3.
 
 
 
